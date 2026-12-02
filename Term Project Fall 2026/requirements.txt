@@ -1,0 +1,7 @@
+crewai[litellm]==1.15.47
+langchain==0.3.27
+langchain-community==0.3.31
+chromadb==1.5.9
+sentence-transformers==6.3.0
+streamlit==1.67.0
+python-dotenv
